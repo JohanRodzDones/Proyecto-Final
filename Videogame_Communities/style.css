@@ -546,7 +546,7 @@ footer {
         font-size: 14px;
     }
 
-/* ===== Accesability ===== */
+/* ===== Accessibility ===== */
 .sr-only {
     position: absolute;
     width: 1px;
@@ -564,6 +564,17 @@ footer {
     outline-offset: 2px;
 }
 
+/* ===== Keyboard Accessibility Focus ===== */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+    outline: 3px solid var(--color-hover;
+    outline-offset: 3px;
+}
+
+
 /* ===== Responsive ===== */
 @media (max-width: 768px) {
     header h1 {
@@ -577,4 +588,54 @@ footer {
         section h2 {
             font-size: 1.5rem;
         }
+
+    main {
+        padding: 25px 15px;
+    }
+
+    section {
+        padding: 25px 20px;
+    }
+
+    nav {
+        gap: 8px;
+    }
+
+        nav a {
+            font-size: 15px;
+            padding: 8px 12px;
+        }
+}
+
+@media (max-width: 480px) {
+    header {
+        padding: 15px 10px;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+        nav a {
+            width: 100%;
+            text-align: center;
+        }
+
+    section {
+        padding: 20px 15px;
+    }
+
+        section h2 {
+            font-size: 1.5rem;
+        }
+
+    .button-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .main-trigger {
+        font-size: 17px;
+        padding: 22px 15px;
+    }
 }
