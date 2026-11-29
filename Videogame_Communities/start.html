@@ -1,0 +1,93 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="La salud mental y comunidades de videojuegos" />
+    <meta name="keywords" content="salud mental, comunidades, videojuegos" />
+    <meta name="author" content="Johan S. Rodríguez Dones" />
+    <!-- Title -->
+    <title>Beginning</title>
+    <!-- Link to the CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Link for Javascript -->
+    <script src="feedback_script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Videogames Communities &amp; Mental Health of Players</h1>
+
+        <div class="logo-circle">
+            <span>Game<br>Toxicity</span>
+        </div>
+
+        <!-- Navegation -->
+        <nav role="navigation" aria-label="Navegación principal">
+            <a href="start.html" aria-current="page">Beginning</a>
+            <a href="data.html">Data Center</a>
+            <a href="about.html">About me</a>
+            <a href="form.html">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Beginning -->
+    <main>
+        <section>
+            <h2>Welcome</h2>
+
+            <p>
+                This website is dedicated to helping users manage &amp; understand communities of different video games.
+            </p>
+            <p>
+                The website also includes recommendations to manage the mental health of the users when connecting with the video game's communities.
+            </p>
+        </section>
+        <br />
+        <section>
+            <img src="Image/main_videogame.jpg" alt="a desk with a keyboard, mouse, controller and headphones" class="hero-img" loading="lazy" />
+
+            <div class="image-fallback">
+                [Imagen no disponible]
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="logo-circle">
+            <span>Game<br>Toxicity</span>
+        </div>
+    </footer>
+
+    <!-- Feedback -->
+    <button id="open-feedback" class="feedback-tab">Feedback</button>
+
+    <div id="feedback-overlay" class="modal-overlay hidden">
+        <div class="feedback-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" tabindex="-1">
+
+            <div class="modal-header">
+                <h2 id="modal-title">New feedback form</h2>
+                <button id="close-feedback" class="close-btn" aria-label="Close">&times;</button>
+            </div>
+
+            <form id="feedback-form" class="modal-body">
+                <label class="question-label">Was the information on this page useful to you? <span class="required">*</span></label>
+
+                <div class="vote-group">
+                    <button type="button" class="vote-btn" data-value="Yes">👍 Yes</button>
+                    <button type="button" class="vote-btn" data-value="No">👎 No</button>
+                </div>
+                <input type="hidden" id="useful-input" name="useful" required>
+
+                <label for="elaborate" class="question-label">Please elaborate on your answer:</label>
+                <textarea id="elaborate" name="elaborate" rows="4"></textarea>
+
+                <div class="submit-row">
+                    <button type="submit" class="send-btn">Send &check;</button>
+                </div>
+            </form>
+
+        </div>
+    </div>
+</body>
+</html>
