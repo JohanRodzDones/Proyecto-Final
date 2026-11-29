@@ -1,2 +1,2 @@
 # Proyecto-Final
-Salud mental y Comunidad positiva en videojuegos
+Comunidades de videojuegos y la salud mental de los juegadores.
