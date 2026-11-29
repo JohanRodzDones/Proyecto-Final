@@ -3,8 +3,8 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="La salud mental y comunidades de videojuegos" />
-    <meta name="keywords" content="salud mental, comunidades, videojuegos" />
+    <meta name="description" content="Video game communities and mental health of players" />
+    <meta name="keywords" content="mental health, communities, community, video games" />
     <meta name="author" content="Johan S. Rodríguez Dones" />
     <!-- Title -->
     <title>About me</title>
@@ -23,9 +23,9 @@
         </div>
 
         <!-- Navegation -->
-        <nav role="navigation" aria-label="Navegación principal">
+        <nav role="navigation" aria-label="Main navigation">
             <a href="start.html">Beginning</a>
-            <a href="data.html">Data Center</a>
+            <a href="info.html">Data Center</a>
             <a href="about.html" aria-current="page">About me</a>
             <a href="form.html">Contact</a>
         </nav>
@@ -38,7 +38,7 @@
         </section>
         <br />
         <section>
-            <div class="main-dropdown" align="center">
+            <div class="main-dropdown">
                 <button type="button" class="main-trigger" aria-expanded="false">
                     Personal Information
                 </button>
@@ -67,10 +67,11 @@
         <div class="logo-circle">
             <span>Game<br>Toxicity</span>
         </div>
+        <p>© 2026 Game Toxicity</p>
     </footer>
 
     <!-- Feedback -->
-    <button id="open-feedback" class="feedback-tab">Feedback</button>
+    <button id="open-feedback" class="feedback-tab" aria-label="Open feedback form">Feedback</button>
 
     <div id="feedback-overlay" class="modal-overlay hidden">
         <div class="feedback-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" tabindex="-1">
@@ -81,11 +82,15 @@
             </div>
 
             <form id="feedback-form" class="modal-body">
-                <label class="question-label">Was the information on this page useful to you? <span class="required">*</span></label>
+                <div role="group" aria-labelledby="useful-question">
+                    <p id="useful-question" class="question-label">
+                        Was the information on this page useful to you? <span class="required">*</span>
+                    </p>
 
-                <div class="vote-group">
-                    <button type="button" class="vote-btn" data-value="Yes">👍 Yes</button>
-                    <button type="button" class="vote-btn" data-value="No">👎 No</button>
+                    <div class="vote-group">
+                        <button type="button" class="vote-btn" data-value="Yes" aria-label="Yes, the information was useful">👍 Yes</button>
+                        <button type="button" class="vote-btn" data-value="No" aria-label="No, the information was not useful">👎 No</button>
+                    </div>
                 </div>
                 <input type="hidden" id="useful-input" name="useful" required>
 

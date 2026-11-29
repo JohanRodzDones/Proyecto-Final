@@ -6,7 +6,7 @@
 }
 
 :root {
-    --color-primary: #009007;
+    --color-primary: #007a06;
     --color-primary-dark: #0f3400;
     --color-hover: #0e3928;
     --color-text: #333;
@@ -232,12 +232,13 @@ section {
     max-width: 800px;
     margin: 15px auto 0;
     box-sizing: border-box;
-    text-align: left;
+    text-align: left ;
     animation: slideUp 0.6s ease;
 }
 
     .item-description p {
-        text-align: left;
+        text-align: justify;
+        hyphens: auto;
     }
 
     .item-description.is-open {
@@ -380,6 +381,7 @@ legend {
 .submit {
     color: var(--color-primary);
     font-weight: bolder;
+    text-align: center;
 }
 
 /* ===== Feedback ===== */

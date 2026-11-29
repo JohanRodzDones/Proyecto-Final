@@ -102,7 +102,7 @@
   </ItemGroup>
   <ItemGroup>
     <Content Include="about.html" />
-    <Content Include="data.html" />
+    <Content Include="info.html" />
     <Content Include="dropdown_script.js" />
     <Content Include="feedback_script.js" />
     <Content Include="form.html" />
