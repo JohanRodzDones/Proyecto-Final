@@ -1,0 +1,108 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Video game communities and mental health of players" />
+    <meta name="keywords" content="mental health, communities, community, video games" />
+    <meta name="author" content="Johan S. Rodríguez Dones" />
+    <!-- Title -->
+    <title>About me</title>
+    <!-- Link to the CSS Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Link for Javascript -->
+    <script src="dropdown_script.js" defer></script>
+    <script src="feedback_script.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="header-top">
+            <div class="logo-circle">
+                <span>Game<br>Toxicity</span>
+            </div>
+            <h1>Videogames Communities &amp; Mental Health of Players</h1>
+        </div>
+
+        <!-- Navegation -->
+        <nav role="navigation" aria-label="Main navigation">
+            <a href="start.html">Beginning</a>
+            <a href="info.html">Data Center</a>
+            <a href="about.html" aria-current="page">About me</a>
+            <a href="form.html">Contact</a>
+        </nav>
+    </header>
+
+    <!-- About me -->
+    <main>
+        <section>
+            <h2>About Me</h2>
+        </section>
+        <br />
+        <section>
+            <h2 class="heading-box">
+                Personal Information
+            </h2>
+
+            <div class="info-card" tabindex="0">
+                <h3>Name:</h3>
+                <p>
+                    Johan S. Rodr&iacute;guez Dones
+                </p>
+                <h3>Email:</h3>
+                <p>
+                    <a href="mailto:johansrodz22@gmail.com">johansrodz22@gmail.com</a>
+                </p>
+                <h3>Phone:</h3>
+                <p>
+                    (787)-675-6365
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-bottom">
+            <div class="logo-circle">
+                <span>Game<br>Toxicity</span>
+            </div>
+            <p>© 2026 Johan S. Rodríguez Dones</p>
+        </div>
+    </footer>
+
+    <!-- Feedback -->
+    <button id="open-feedback" class="feedback-tab" aria-label="Open feedback form">Feedback</button>
+
+    <div id="feedback-overlay" class="modal-overlay hidden">
+        <div class="feedback-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" tabindex="-1">
+
+            <div class="modal-header">
+                <h2 id="modal-title">New feedback form</h2>
+                <button id="close-feedback" class="close-btn" aria-label="Close">&times;</button>
+            </div>
+
+            <form id="feedback-form" class="modal-body">
+                <div role="group" aria-labelledby="useful-question">
+                    <p id="useful-question" class="question-label">
+                        Was the information on this page useful to you? <span class="required">*</span>
+                    </p>
+
+                    <div class="vote-group">
+                        <button type="button" class="vote-btn" data-value="Yes" aria-label="Yes, the information was useful"> Yes</button>
+                        <button type="button" class="vote-btn" data-value="No" aria-label="No, the information was not useful"> No</button>
+                    </div>
+                </div>
+                <input type="hidden" id="useful-input" name="useful" required>
+
+                <label for="elaborate" class="question-label">Please elaborate on your answer:</label>
+                <textarea id="elaborate" name="elaborate" rows="4"></textarea>
+
+                <div class="submit-row">
+                    <button type="submit" class="send-btn">Send</button>
+                </div>
+            </form>
+
+        </div>
+    </div>
+</body>
+</html>

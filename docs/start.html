@@ -1,0 +1,110 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Video game communities and mental health of players" />
+    <meta name="keywords" content="mental health, communities, community, video games" />
+    <meta name="author" content="Johan S. Rodríguez Dones" />
+    <!-- Title -->
+    <title>Beginning</title>
+    <!-- Link to the CSS Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Link for Javascript -->
+    <script src="dropdown_script.js" defer></script>
+    <script src="feedback_script.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="header-top">
+            <div class="logo-circle">
+                <span>Game<br>Toxicity</span>
+            </div>
+            <h1>Videogames Communities &amp; Mental Health of Players</h1>
+        </div>
+            <!-- Navegation -->
+            <nav role="navigation" aria-label="Main navigation">
+                <a href="start.html" aria-current="page">Beginning</a>
+                <a href="info.html">Data Center</a>
+                <a href="about.html">About me</a>
+                <a href="form.html">Contact</a>
+            </nav>
+    </header>
+
+    <!-- Beginning -->
+    <main>
+        <section>
+            <h2>Welcome</h2>
+
+            <p>
+                This website is dedicated to helping users manage &amp; understand communities of different video games.
+            </p>
+            <p>
+                The website also includes recommendations to manage the mental health of the users when connecting with the video game's communities.
+            </p>
+        </section>
+        <br />
+        <section>
+            <img src="Image/main_videogame.jpg" alt="a desk with a keyboard, mouse, controller and headphones" class="hero-img" loading="lazy" />
+
+            <div class="image-fallback">
+                [Image not available]
+            </div>
+        </section>
+        <br />
+        <section>
+            <h2>Introduction</h2>
+            <p>
+                The main topic of this website is about opposing toxic communities that can affect the mental health of the players. 
+                In the <a href="info.html"><b>Data Center</b></a> page, the user will be informed and provided about the efects that video games have upon affecting the health of the person. 
+                The toxicity in a video game is refered as the negative actions that players do to another player inside the game.
+            </p>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-bottom">
+            <div class="logo-circle">
+                <span>Game<br>Toxicity</span>
+            </div>
+            <p>© 2026 Johan S. Rodríguez Dones</p>
+        </div>
+    </footer>
+
+    <!-- Feedback -->
+    <button id="open-feedback" class="feedback-tab" aria-label="Open feedback form">Feedback</button>
+
+    <div id="feedback-overlay" class="modal-overlay hidden">
+        <div class="feedback-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" tabindex="-1">
+
+            <div class="modal-header">
+                <h2 id="modal-title">New feedback form</h2>
+                <button id="close-feedback" class="close-btn" aria-label="Close">&times;</button>
+            </div>
+
+            <form id="feedback-form" class="modal-body">
+                <div role="group" aria-labelledby="useful-question">
+                    <p id="useful-question" class="question-label">
+                        Was the information on this page useful to you? <span class="required">*</span>
+                    </p>
+
+                    <div class="vote-group">
+                        <button type="button" class="vote-btn" data-value="Yes" aria-label="Yes, the information was useful"> Yes</button>
+                        <button type="button" class="vote-btn" data-value="No" aria-label="No, the information was not useful"> No</button>
+                    </div>
+                </div>
+                <input type="hidden" id="useful-input" name="useful" required>
+
+                <label for="elaborate" class="question-label">Please elaborate on your answer:</label>
+                <textarea id="elaborate" name="elaborate" rows="4"></textarea>
+
+                <div class="submit-row">
+                    <button type="submit" class="send-btn">Send </button>
+                </div>
+            </form>
+
+        </div>
+    </div>
+</body>
+</html>

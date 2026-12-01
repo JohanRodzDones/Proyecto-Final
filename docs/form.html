@@ -1,0 +1,137 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Video game communities and mental health of players" />
+    <meta name="keywords" content="mental health, communities, community, video games" />
+    <meta name="author" content="Johan S. Rodríguez Dones" />
+    <!-- Title -->
+    <title>Contact</title>
+    <!-- Link to the CSS Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+    
+</head>
+<body>
+    <header>
+        <div class="header-top">
+            <div class="logo-circle">
+                <span>Game<br>Toxicity</span>
+            </div>
+            <h1>Videogames Communities &amp; Mental Health of Players</h1>
+        </div>
+
+        <!-- Navegation -->
+        <nav role="navigation" aria-label="Main navigation">
+            <a href="start.html">Beginning</a>
+            <a href="info.html">Data Center</a>
+            <a href="about.html">About me</a>
+            <a href="form.html" aria-current="page">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Contact</h2>
+            <p>
+                Make an appointment form for any problems that need personal assistance.
+            </p>
+        </section>
+        <br />
+
+        <!-- Form -->
+        <section>
+            <h2>Form</h2>
+
+            <form id="form" novalidate>
+                <fieldset>
+                    <legend>Register</legend>
+                    <label for="name">Name:</label>
+                    <br />
+                    <input type="text" id="name" name="name" placeholder="Full name"/>
+                    <p class="errors" id="error1" aria-live="polite"></p>
+                    <br />
+                    <br />
+                    <label for="email">Email</label>
+                    <br />
+                    <input type="email" id="email" name="email"/>
+                    <p class="errors" id="error2" aria-live="polite"></p>
+                    <br />
+                    <br />
+                    <label for="phone">Phone</label>
+                    <br />
+                    <input type="tel" id="phone" name="phone" maxlength="10"/>
+                    <p class="errors" id="error3" aria-live="polite"></p>
+                </fieldset>
+                <br />
+                <fieldset>
+                    <legend>Reason for registering</legend>
+
+                    <label><input type="radio" id="reason1" name="choice" value="1"> Customer Service</label><br />
+                    <label><input type="radio" id="reason2" name="choice" value="2"> Mental Health Recommendation</label><br />
+                    <label><input type="radio" id="reason3" name="choice" value="3"> Other:</label><br />
+                    <textarea id="reasonother" name="other" rows="4" aria-label="Specify other reason"></textarea>
+                    <p class="errors" id="errorselect" aria-live="polite"></p>
+
+                </fieldset>
+
+                <div class="button-grid">
+                    <button class="cta-button" id="reset" type="reset" onclick="return confirmReset()">Reset</button>
+                    <button class="cta-button" id="send" type="submit">Submit</button>
+                </div>
+                <br />
+                <p class="submit" id="sent" aria-live="polite"></p>
+
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-bottom">
+            <div class="logo-circle">
+                <span>Game<br>Toxicity</span>
+            </div>
+            <p>© 2026 Johan S. Rodríguez Dones</p>
+        </div>
+    </footer>
+
+    <!-- Feedback -->
+    <button id="open-feedback" class="feedback-tab" aria-label="Open feedback form">Feedback</button>
+
+    <div id="feedback-overlay" class="modal-overlay hidden">
+        <div class="feedback-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" tabindex="-1">
+
+            <div class="modal-header">
+                <h2 id="modal-title">New feedback form</h2>
+                <button id="close-feedback" class="close-btn" aria-label="Close">&times;</button>
+            </div>
+
+            <form id="feedback-form" class="modal-body">
+                <div role="group" aria-labelledby="useful-question">
+                    <p id="useful-question" class="question-label">
+                        Was the information on this page useful to you? <span class="required">*</span>
+                    </p>
+
+                    <div class="vote-group">
+                        <button type="button" class="vote-btn" data-value="Yes" aria-label="Yes, the information was useful"> Yes</button>
+                        <button type="button" class="vote-btn" data-value="No" aria-label="No, the information was not useful"> No</button>
+                    </div>
+                </div>
+                <input type="hidden" id="useful-input" name="useful" required>
+
+                <label for="elaborate" class="question-label">Please elaborate on your answer:</label>
+                <textarea id="elaborate" name="elaborate" rows="4"></textarea>
+
+                <div class="submit-row">
+                    <button type="submit" class="send-btn">Send </button>
+                </div>
+            </form>
+
+        </div>
+    </div>
+    <!-- Link for Javascript -->
+    <script src="form_script.js"></script>
+    <script src="feedback_script.js"></script>
+</body>
+</html>
