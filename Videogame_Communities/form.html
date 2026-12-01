@@ -9,15 +9,16 @@
     <!-- Title -->
     <title>Contact</title>
     <!-- Link to the CSS Stylesheet -->
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="styles.css">
     
 </head>
 <body>
     <header>
-        <h1>Videogames Communities &amp; Mental Health of Players</h1>
-
-        <div class="logo-circle">
-            <span>Game<br>Toxicity</span>
+        <div class="header-top">
+            <div class="logo-circle">
+                <span>Game<br>Toxicity</span>
+            </div>
+            <h1>Videogames Communities &amp; Mental Health of Players</h1>
         </div>
 
         <!-- Navegation -->
@@ -47,26 +48,26 @@
                     <legend>Register</legend>
                     <label for="name">Name:</label>
                     <br />
-                    <input type="text" id="name" name="name" placeholder="Full name" required />
+                    <input type="text" id="name" name="name" placeholder="Full name"/>
                     <p class="errors" id="error1" aria-live="polite"></p>
                     <br />
                     <br />
                     <label for="email">Email</label>
                     <br />
-                    <input type="email" id="email" name="email" required />
+                    <input type="email" id="email" name="email"/>
                     <p class="errors" id="error2" aria-live="polite"></p>
                     <br />
                     <br />
                     <label for="phone">Phone</label>
                     <br />
-                    <input type="tel" id="phone" name="phone" maxlength="10" required />
+                    <input type="tel" id="phone" name="phone" maxlength="10"/>
                     <p class="errors" id="error3" aria-live="polite"></p>
                 </fieldset>
                 <br />
                 <fieldset>
                     <legend>Reason for registering</legend>
 
-                    <label><input type="radio" id="reason1" name="choice" value="1" required> Customer Service</label><br />
+                    <label><input type="radio" id="reason1" name="choice" value="1"> Customer Service</label><br />
                     <label><input type="radio" id="reason2" name="choice" value="2"> Mental Health Recommendation</label><br />
                     <label><input type="radio" id="reason3" name="choice" value="3"> Other:</label><br />
                     <textarea id="reasonother" name="other" rows="4" aria-label="Specify other reason"></textarea>
@@ -87,11 +88,12 @@
 
     <!-- Footer -->
     <footer>
-
-        <div class="logo-circle">
-            <span>Game<br>Toxicity</span>
+        <div class="footer-bottom">
+            <div class="logo-circle">
+                <span>Game<br>Toxicity</span>
+            </div>
+            <p>© 2026 Johan S. Rodríguez Dones</p>
         </div>
-        <p>© 2026 Game Toxicity</p>
     </footer>
 
     <!-- Feedback -->
@@ -129,7 +131,7 @@
         </div>
     </div>
     <!-- Link for Javascript -->
-    <script src="form_script.js" defer></script>
+    <script src="form_script.js"></script>
     <script src="feedback_script.js"></script>
 </body>
 </html>

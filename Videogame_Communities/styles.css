@@ -62,22 +62,39 @@ header {
         text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
     }
 
+.header-top {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr; 
+    align-items: center; 
+    width: 100%;
+    padding: 0 20px; 
+}
+
+.header-top h1 {
+    grid-column: 2; 
+    margin: 0;
+    text-align: center;
+}
+
+
+
 /* ===== Logo ===== */
 .logo-circle {
-    width: 70px;
-    height: 70px;
+    width: 140px;
+    height: 140px;
     border-radius: 50%;
     background: radial-gradient(circle at 30% 50%, #16570c 60%, #134100 100%);
     display: flex;
     align-items: center;
     justify-content: flex-end;
-    padding-right: 8px;
+    padding-right: 30px;
     color: #ffffff;
     font-weight: 800;
-    font-size: 13px;
+    font-size: 20px;
     line-height: 1.05;
     text-align: center;
     position: relative;
+    justify-self: start;
 }
 
 /* ===== Links ===== */
@@ -565,6 +582,20 @@ footer {
         font-size: 14px;
     }
 
+.footer-bottom {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    width: 100%;
+    padding: 0 20px;
+}
+
+    .footer-bottom p {
+        grid-column: 2;
+        margin: 0;
+        text-align: center;
+    }
+
 /* ===== Accessibility ===== */
 .sr-only {
     position: absolute;
@@ -589,7 +620,7 @@ button:focus-visible,
 input:focus-visible,
 textarea:focus-visible,
 [tabindex]:focus-visible {
-    outline: 3px solid var(--color-hover;
+    outline: 3px solid var(--color-hover);
     outline-offset: 3px;
 }
 

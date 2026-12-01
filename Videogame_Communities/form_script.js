@@ -26,7 +26,7 @@ form.addEventListener("submit", function (event) {
         error1.textContent = "";
     }
 
-    if (email === "") {
+    if (email === "" || !entry2.checkValidity()) {
         error2.textContent = "*Write your email";
         isValid = false;
     } else {
