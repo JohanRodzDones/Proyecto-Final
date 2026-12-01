@@ -108,7 +108,7 @@
     <Content Include="form.html" />
     <Content Include="form_script.js" />
     <Content Include="Global.asax" />
-    <Content Include="start.html" />
+    <Content Include="index.html" />
     <Content Include="styles.css" />
     <Content Include="Web.config" />
   </ItemGroup>
