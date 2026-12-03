@@ -2,7 +2,7 @@
 Video game communities and the mental health of players.
 # Videogame Communities
 
-A web application designed for videogame communities, featuring an interactive user interface and form validation.
+A web application designed to inform the users about different videogame communities and how they can affect a person's mental health.
 
 ## Features
 * Responsive layout built with HTML and CSS
