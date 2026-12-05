@@ -9,5 +9,3 @@ Gaming should be a source of joy, connection, and stress relief, not a way to da
 
 ## Sources & Disclaimer
 The information and resources provided in this project were gathered using AI assistance and mental health and gaming research websites. *Note: This platform is for educational and advocacy purposes and does not replace professional psychological advice.*
-
-![Vista previa del proyecto](ruta-de-tu-imagen.png)
