@@ -7,7 +7,7 @@ A web application designed to inform the users about different videogame communi
 ## Features
 * Responsive layout built with HTML and CSS
 * Interactive form validation and user feedback with JavaScript
-* Structured as a Visual Studio solution (`Videogame_Communities.slnx`)
+* Plus interactive drop-down buttons with Javascript
 
 ## Additional info:
 All of the information given in the website is obtain between AI and other websites.
