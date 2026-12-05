@@ -1,13 +1,11 @@
-# Proyecto-Final
-Video game communities and the mental health of players.
-# Videogame Communities
+# Game Toxicity: Videogame Communities & Mental Health
 
-A web application designed to inform the users about different videogame communities and how they can affect a person's mental health.
+Gaming should be a source of joy, connection, and stress relief, not to be damaging your mental health. This is a web application dedicated into raising awareness about how different gaming environments can impact players' mental health, making the community recognize toxicity, and prioritize emotional wellness.
 
-## Features
-* Responsive layout built with HTML and CSS
-* Interactive form validation and user feedback with JavaScript
-* Plus interactive drop-down buttons with Javascript
+## Key Features
+* **Responsive Design:** Accessible across desktop and mobile devices, built with HTML and CSS.
+* **Interactive Guidance:** Dynamic drop-down menus powered by JavaScript to explore specific community impacts and mental health resources.
+* **Community Support Form:** Interactive form with real-time validation and user feedback so players can ask questions, share experiences, or seek guidance.
 
-## Additional info:
-All of the information given in the website is obtain between AI and other websites.
+## Sources & Disclaimer
+The information and resources provided in this project were gathered using AI assistance and reputable mental health and gaming research websites. *Note: This platform is for educational and advocacy purposes and does not replace professional psychological advice.*
