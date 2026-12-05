@@ -1,6 +1,6 @@
 # Game Toxicity: Videogame Communities & Mental Health
 
-Gaming should be a source of joy, connection, and stress relief, not to be damaging your mental health. This is a web application dedicated into raising awareness about how different gaming environments can impact players' mental health, making the community recognize toxicity, and prioritize emotional wellness.
+Gaming should be a source of joy, connection, and stress relief, not a way to damage or destroy your mental health. This is a web application dedicated into raising awareness about how different gaming environments can impact players' mental health, making the community recognize toxicity, and prioritize emotional wellness.
 
 ## Key Features
 * **Responsive Design:** Accessible across desktop and mobile devices, built with HTML and CSS.
